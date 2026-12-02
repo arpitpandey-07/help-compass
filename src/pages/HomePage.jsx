@@ -5,7 +5,6 @@ import {
   ClipboardList,
   Compass,
   Search,
-  ShieldAlert,
   Sparkles,
   CheckCircle2,
   BookOpenText,
@@ -305,15 +304,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* Prototype Notice */}
-      <div
-        role="note"
-        className="flex items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50/90 px-4 py-3.5 text-sm text-amber-950"
-      >
-        <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" aria-hidden="true" />
-        <p>{PROJECT_META.prototypeNotice}</p>
-      </div>
 
       {/* How Help Compass Works */}
       <section aria-labelledby="how-it-works-heading" className="space-y-4">

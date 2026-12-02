@@ -1,10 +1,9 @@
 import { useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Search, ArrowRight, UserCheck, Info, RotateCcw } from 'lucide-react';
-import { CATEGORIES, DIRECTORY_TOPICS, PROJECT_META } from '../data/compassData';
+import { Search, ArrowRight, UserCheck, RotateCcw } from 'lucide-react';
+import { CATEGORIES, DIRECTORY_TOPICS } from '../data/compassData';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CategoryIcon from '../components/CategoryIcon';
-import VerificationBadge from '../components/VerificationBadge';
 import FallbackSupportCard from '../components/FallbackSupportCard';
 
 export default function WhoCanHelpPage() {
@@ -64,22 +63,14 @@ export default function WhoCanHelpPage() {
 
       {/* Header */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs space-y-4">
-        <div className="flex flex-wrap items-start justify-between gap-3">
-          <div className="space-y-1.5">
-            <h1 className="text-2xl font-bold text-[#0F294A] sm:text-3xl">
-              Your First Contact – Who Can Help?
-            </h1>
-            <p className="text-sm text-slate-600 sm:text-base max-w-2xl">
-              Select a topic below to see the suggested first contact, what to explain, and what
-              details to keep ready.
-            </p>
-          </div>
-          <VerificationBadge />
-        </div>
-
-        <div className="flex items-start gap-2.5 rounded-xl border border-blue-100 bg-blue-50/70 px-3.5 py-2.5 text-xs sm:text-sm text-slate-700">
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-blue-700" aria-hidden="true" />
-          <span>{PROJECT_META.prototypeNotice}</span>
+        <div className="space-y-1.5">
+          <h1 className="text-2xl font-bold text-[#0F294A] sm:text-3xl">
+            Your First Contact – Who Can Help?
+          </h1>
+          <p className="text-sm text-slate-600 sm:text-base max-w-2xl">
+            Select a topic below to see the suggested first contact, what to explain, and what
+            details to keep ready.
+          </p>
         </div>
 
         {/* Search Input */}
@@ -195,7 +186,6 @@ export default function WhoCanHelpPage() {
                       <CategoryIcon name={cat?.iconName} className="h-3.5 w-3.5" />
                       <span>{cat?.name}</span>
                     </span>
-                    {topic.needsVerification && <VerificationBadge />}
                   </div>
 
                   <div>

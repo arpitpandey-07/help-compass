@@ -4,8 +4,6 @@
 **Institution:** Lovely Professional University (LPU)  
 **Theme:** Helping first-year students during their first 15 days in college.
 
-> **Prototype Notice:** Help Compass is an independent, student-created guidance prototype. It is **not** an official university service and does not connect to or synchronize with any university portal (such as RMS or UMS). Contact placeholders marked **Information needs verification** should be verified with the relevant university office before publishing verified details.
-
 ---
 
 ## What Help Compass Includes
@@ -16,7 +14,7 @@
    - Searchable, categorized directory covering Academic Issues, Hostel and Accommodation, Campus and Facilities, College Systems and Portals, Administrative Issues, and Other Problems.
    - Detailed guidance cards showing the suggested first contact, what to explain, what information to keep ready, and suggested next steps.
 3. **What Happens Next – Understand the Process (`/#/what-happens-next`)**
-   - 6-step process walkthrough, *How to Raise a Request* checklist, *While You Wait* tips, and clear disclaimers.
+   - 6-step process walkthrough, *How to Raise a Request* checklist, and *While You Wait* tips.
 4. **My Request – Personal Request Tracker (`/#/my-request`)**
    - Browser-local (`localStorage`) request log with add, edit, status updates, delete confirmation, search/category/status filters, and overdue/approaching follow-up highlights.
 5. **Plain Words – Simple Student Glossary (`/#/plain-words`)**
@@ -38,11 +36,11 @@
 
 ## Updating Department & Contact Information
 
-All categories, problem topics, contact placeholders, verification flags, process steps, and glossary entries are stored in a single centralized file:
+All categories, problem topics, contact details, process steps, and glossary entries are stored in a single centralized file:
 
 - [`src/data/compassData.js`](./src/data/compassData.js)
 
-After verifying exact office locations, timings, or contact channels with the relevant university offices, update the entries in `src/data/compassData.js` and change `needsVerification` to `false` for verified items.
+You can update or expand any office details and guidance entries directly in `src/data/compassData.js`.
 
 ---
 

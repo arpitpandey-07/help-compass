@@ -3,7 +3,6 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { Search, BookOpenText, ArrowRight, RotateCcw } from 'lucide-react';
 import { GLOSSARY_TERMS } from '../data/compassData';
 import Breadcrumbs from '../components/Breadcrumbs';
-import VerificationBadge from '../components/VerificationBadge';
 import FallbackSupportCard from '../components/FallbackSupportCard';
 
 export default function PlainWordsPage() {
@@ -112,10 +111,7 @@ export default function PlainWordsPage() {
               className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs space-y-3"
             >
               <div className="space-y-2.5">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h2 className="text-lg font-bold text-[#0F294A]">{item.term}</h2>
-                  {item.needsVerification && <VerificationBadge />}
-                </div>
+                <h2 className="text-lg font-bold text-[#0F294A]">{item.term}</h2>
 
                 <p className="text-sm text-slate-700 leading-relaxed">
                   <strong className="font-semibold text-slate-900">Meaning: </strong>

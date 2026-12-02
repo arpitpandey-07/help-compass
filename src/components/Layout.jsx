@@ -195,7 +195,6 @@ export default function Layout({ children }) {
             <div className="space-y-1 text-sm text-slate-600">
               <p className="font-semibold text-[#0F294A]">{PROJECT_META.footerLines[0]}</p>
               <p>{PROJECT_META.footerLines[1]}</p>
-              <p className="text-xs text-slate-500">{PROJECT_META.footerLines[2]}</p>
             </div>
 
             <div className="flex flex-wrap gap-2 text-xs">

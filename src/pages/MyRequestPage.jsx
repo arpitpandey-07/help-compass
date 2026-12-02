@@ -13,7 +13,6 @@ import {
   AlertTriangle,
   CircleDot,
   FileEdit,
-  Info,
   X,
   Sparkles,
 } from 'lucide-react';
@@ -175,7 +174,7 @@ export default function MyRequestPage() {
             : item
         )
       );
-      showToast('Request record updated and saved in this browser.');
+      showToast('Request record updated.');
     } else {
       const newRecord = {
         id: `req-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
@@ -189,7 +188,7 @@ export default function MyRequestPage() {
         updatedAt: nowIso,
       };
       setRequests((prev) => [newRecord, ...prev]);
-      showToast('New request saved in this browser.');
+      showToast('New request saved.');
     }
 
     closeForm();
@@ -273,18 +272,6 @@ export default function MyRequestPage() {
             <Plus className="h-4 w-4" aria-hidden="true" />
             <span>+ Add New Request</span>
           </button>
-        </div>
-
-        {/* Required Browser-Only Notice */}
-        <div
-          role="note"
-          className="flex items-start gap-2.5 rounded-xl border border-blue-200 bg-blue-50/80 px-4 py-3 text-sm text-[#0F294A]"
-        >
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-blue-700" aria-hidden="true" />
-          <p>
-            Your request records are saved in this browser only. They are not submitted to or
-            synchronized with any university department.
-          </p>
         </div>
 
         {/* Lightweight Summary Pills */}

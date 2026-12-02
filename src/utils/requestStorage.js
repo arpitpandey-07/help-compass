@@ -125,7 +125,7 @@ export function createDemoRequest() {
     category: 'Hostel and Accommodation',
     dateSubmitted: getOffsetIsoDate(-3),
     referenceNumber: 'DEMO-REF-001 (Sample)',
-    departmentContacted: 'Relevant hostel office – verify contact details',
+    departmentContacted: 'Relevant hostel office',
     status: 'Follow-up Needed',
     followUpDate: getTodayIsoDate(),
     notes:

@@ -11,7 +11,6 @@ import {
 import { CATEGORIES, DIRECTORY_TOPICS } from '../data/compassData';
 import Breadcrumbs from '../components/Breadcrumbs';
 import CategoryIcon from '../components/CategoryIcon';
-import VerificationBadge from '../components/VerificationBadge';
 import FallbackSupportCard from '../components/FallbackSupportCard';
 
 export default function TopicDetailPage() {
@@ -67,17 +66,16 @@ export default function TopicDetailPage() {
       <article className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-2xs space-y-6">
         {/* Title & Badges */}
         <div className="space-y-3 border-b border-slate-100 pb-5">
-          <div className="flex flex-wrap items-center gap-2">
-            {category && (
+          {category && (
+            <div className="flex flex-wrap items-center gap-2">
               <span
                 className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium ${category.colorClasses}`}
               >
                 <CategoryIcon name={category.iconName} className="h-3.5 w-3.5" />
                 <span>{category.name}</span>
               </span>
-            )}
-            {topic.needsVerification && <VerificationBadge />}
-          </div>
+            </div>
+          )}
 
           <h1 className="text-2xl font-bold text-[#0F294A] sm:text-3xl">{topic.title}</h1>
           <p className="text-sm sm:text-base text-slate-600">{topic.shortSummary}</p>
@@ -88,16 +86,13 @@ export default function TopicDetailPage() {
           aria-labelledby="first-contact-heading"
           className="rounded-2xl border border-blue-200 bg-blue-50/70 p-5 space-y-3"
         >
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2
-              id="first-contact-heading"
-              className="inline-flex items-center gap-2 text-base font-bold text-[#0F294A]"
-            >
-              <UserCheck className="h-5 w-5 text-blue-700" aria-hidden="true" />
-              <span>Suggested First Point of Contact</span>
-            </h2>
-            {topic.needsVerification && <VerificationBadge />}
-          </div>
+          <h2
+            id="first-contact-heading"
+            className="inline-flex items-center gap-2 text-base font-bold text-[#0F294A]"
+          >
+            <UserCheck className="h-5 w-5 text-blue-700" aria-hidden="true" />
+            <span>Suggested First Point of Contact</span>
+          </h2>
 
           <p className="text-base font-semibold text-slate-900">
             {topic.suggestedFirstContact}
@@ -106,7 +101,7 @@ export default function TopicDetailPage() {
           <div className="flex items-start gap-2 text-sm text-slate-700">
             <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-slate-500" aria-hidden="true" />
             <span>
-              <strong className="font-medium">Office placeholder:</strong>{' '}
+              <strong className="font-medium">Where to check:</strong>{' '}
               {topic.officePlaceholder}
             </span>
           </div>

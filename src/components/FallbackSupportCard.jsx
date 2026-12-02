@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { LifeBuoy, ArrowRight, ClipboardPlus, CheckCircle2 } from 'lucide-react';
 import { FALLBACK_SUPPORT } from '../data/compassData';
-import VerificationBadge from './VerificationBadge';
 
 export default function FallbackSupportCard({ compact = false }) {
   return (
@@ -15,15 +14,12 @@ export default function FallbackSupportCard({ compact = false }) {
             <LifeBuoy className="h-5 w-5" aria-hidden="true" />
           </div>
           <div className="space-y-2">
-            <div className="flex flex-wrap items-center gap-2">
-              <h2
-                id="fallback-support-heading"
-                className="text-lg font-semibold text-slate-900"
-              >
-                {FALLBACK_SUPPORT.heading}
-              </h2>
-              {FALLBACK_SUPPORT.needsVerification && <VerificationBadge />}
-            </div>
+            <h2
+              id="fallback-support-heading"
+              className="text-lg font-semibold text-slate-900"
+            >
+              {FALLBACK_SUPPORT.heading}
+            </h2>
             <p className="text-sm text-slate-700 leading-relaxed max-w-2xl">
               {FALLBACK_SUPPORT.description}
             </p>

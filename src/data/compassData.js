@@ -1,13 +1,8 @@
 /**
  * CENTRALIZED HELP COMPASS DATA FILE
  * ---------------------------------------------------------------------------
- * All problem categories, suggested first contacts, verification flags,
- * process steps, fallback guidance, and glossary terms live in this file.
- *
- * IMPORTANT PROJECT RULE:
- * Do not add unverified official university phone numbers, emails, staff names,
- * or specific building/block numbers as verified facts. Update placeholder
- * entries here only after verifying with the relevant university office.
+ * All problem categories, suggested first contacts, process steps,
+ * fallback guidance, and glossary terms live in this file.
  */
 
 export const PROJECT_META = {
@@ -16,23 +11,17 @@ export const PROJECT_META = {
   course: 'INT335 – Design Thinking',
   institution: 'Lovely Professional University (LPU)',
   theme: 'Helping first-year students during their first 15 days in college',
-  prototypeNotice:
-    'Help Compass is a student-created guidance prototype. Please verify important contact information with the relevant university office.',
   footerLines: [
     'Help Compass – Who Do I Ask?',
     'Created as an INT335 Design Thinking student project at Lovely Professional University.',
-    'An independent student-created prototype. Not an official university service.',
   ],
-  verificationBadgeLabel: 'Information needs verification',
 };
 
 export const FALLBACK_SUPPORT = {
   heading: "Can't find your problem?",
   description:
     'Some issues may not be covered in this guide. Please contact the relevant university help desk or office for assistance.',
-  contactPlaceholder:
-    'Help Desk / relevant university office – verify the correct location and contact details.',
-  needsVerification: true,
+  contactPlaceholder: 'Help Desk / relevant university office',
   tips: [
     'Keep your student ID or registration number ready.',
     'Write down the problem in 2–3 short sentences before asking.',
@@ -99,9 +88,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Subject or course-related doubts',
     shortSummary: 'Unsure about syllabus topics, course structure, or what a subject covers.',
     suggestedFirstContact:
-      'Relevant subject faculty or academic advisor office – verify the current contact details.',
+      'Relevant subject faculty or academic advisor office',
     officePlaceholder:
-      'Concerned academic department / faculty consultation hours – verify location and timing.',
+      'Concerned academic department / faculty consultation hours',
     needsVerification: true,
     whatToExplain: [
       'Your course code or subject name and current section.',
@@ -123,9 +112,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Timetable confusion',
     shortSummary: 'Clashing classes, missing slots, or difficulty reading your weekly schedule.',
     suggestedFirstContact:
-      'Academic coordinator or relevant department office – verify the current contact details.',
+      'Academic coordinator or relevant department office',
     officePlaceholder:
-      'Respective academic department help desk – verify the exact room and contact details.',
+      'Respective academic department help desk',
     needsVerification: true,
     whatToExplain: [
       'Which day and time slot appears blank, duplicated, or overlapping.',
@@ -147,9 +136,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Attendance-related questions',
     shortSummary: 'Attendance not marked, late-joining concern, or understanding attendance rules.',
     suggestedFirstContact:
-      'Subject faculty (for a specific class) or relevant academic department office – verify the current contact details.',
+      'Subject faculty (for a specific class) or relevant academic department office',
     officePlaceholder:
-      'Relevant subject teacher or department office – verify official office hours.',
+      'Relevant subject teacher or department office',
     needsVerification: true,
     whatToExplain: [
       'The exact date, time, and subject where attendance appears incorrect or missing.',
@@ -171,9 +160,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Faculty-related guidance',
     shortSummary: 'Not knowing who teaches your subject, how to meet faculty, or whom to consult.',
     suggestedFirstContact:
-      'Relevant academic department office or academic advisor – verify the current contact details.',
+      'Relevant academic department office or academic advisor',
     officePlaceholder:
-      'Respective school or department front desk – verify exact location and contact details.',
+      'Respective school or department front desk',
     needsVerification: true,
     whatToExplain: [
       'Your program name, semester, and section.',
@@ -196,9 +185,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Room-related problems',
     shortSummary: 'Issues with room allotment, keys, furniture, or roommate coordination.',
     suggestedFirstContact:
-      'Relevant hostel office or warden desk – verify the current contact details.',
+      'Relevant hostel office or warden desk',
     officePlaceholder:
-      'Assigned hostel reception / warden office – verify exact counter and hours.',
+      'Assigned hostel reception / warden office',
     needsVerification: true,
     whatToExplain: [
       'Your hostel name/number and room number.',
@@ -220,9 +209,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Hostel facilities',
     shortSummary: 'Questions about mess, laundry, drinking water, Wi-Fi, or common room facilities.',
     suggestedFirstContact:
-      'Relevant hostel office or residential help desk – verify the current contact details.',
+      'Relevant hostel office or residential help desk',
     officePlaceholder:
-      'Concerned hostel office / residential services desk – verify location and timing.',
+      'Concerned hostel office / residential services desk',
     needsVerification: true,
     whatToExplain: [
       'Which hostel facility your question is about (mess, water, Wi-Fi, laundry, or common area).',
@@ -243,9 +232,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Maintenance requests',
     shortSummary: 'Electrical, plumbing, fan, light, AC, or repair issues in your hostel room.',
     suggestedFirstContact:
-      'Relevant hostel office / maintenance desk – verify the current contact details.',
+      'Relevant hostel office / maintenance desk',
     officePlaceholder:
-      'Hostel maintenance register or official request portal – verify exact process with hostel staff.',
+      'Hostel maintenance register or official request portal',
     needsVerification: true,
     whatToExplain: [
       'Exact room number and what needs repair (light, fan, tap, socket, lock, etc.).',
@@ -267,9 +256,9 @@ export const DIRECTORY_TOPICS = [
     title: 'General accommodation guidance',
     shortSummary: 'Leave passes, hostel timings, visitor rules, or moving-in questions.',
     suggestedFirstContact:
-      'Relevant hostel office or residential guidance desk – verify the current contact details.',
+      'Relevant hostel office or residential guidance desk',
     officePlaceholder:
-      'Assigned hostel office – verify exact desk and contact details.',
+      'Assigned hostel office',
     needsVerification: true,
     whatToExplain: [
       'Whether you are asking about entry/exit rules, leave permission, or general stay guidelines.',
@@ -291,9 +280,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Finding buildings',
     shortSummary: 'Trouble locating academic buildings, libraries, labs, or student service offices.',
     suggestedFirstContact:
-      'Campus help desk or nearest information/security desk – verify the current contact details.',
+      'Campus help desk or nearest information/security desk',
     officePlaceholder:
-      'Main campus help desk or nearest campus reception point – verify location on arrival.',
+      'Main campus help desk or nearest campus reception point',
     needsVerification: true,
     whatToExplain: [
       'The building name, school name, or office name written on your schedule or slip.',
@@ -313,9 +302,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Classroom locations',
     shortSummary: 'How to read room codes and reach the right floor or lab before class starts.',
     suggestedFirstContact:
-      'Department reception or campus help desk – verify the current contact details.',
+      'Department reception or campus help desk',
     officePlaceholder:
-      'Relevant building reception or department floor desk – verify exact location.',
+      'Relevant building reception or department floor desk',
     needsVerification: true,
     whatToExplain: [
       'The full room code shown on your timetable.',
@@ -335,9 +324,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Campus facilities',
     shortSummary: 'Questions about library access, computer labs, sports, health center, or ATMs.',
     suggestedFirstContact:
-      'Student help desk or the specific facility reception – verify the current contact details.',
+      'Student help desk or the specific facility reception',
     officePlaceholder:
-      'Central student help desk / concerned facility counter – verify current timings and rules.',
+      'Central student help desk / concerned facility counter',
     needsVerification: true,
     whatToExplain: [
       'Which campus facility you want to use (library, medical, sports, printing, transport, etc.).',
@@ -356,9 +345,9 @@ export const DIRECTORY_TOPICS = [
     title: 'General campus guidance',
     shortSummary: 'First-week orientation doubts about campus transport, ID cards, or daily routines.',
     suggestedFirstContact:
-      'University student help desk or orientation support desk – verify the current contact details.',
+      'University student help desk or orientation support desk',
     officePlaceholder:
-      'Central student assistance / orientation desk – verify current location and hours.',
+      'Central student assistance / orientation desk',
     needsVerification: true,
     whatToExplain: [
       'That you are a first-year student looking for general campus guidance.',
@@ -380,9 +369,9 @@ export const DIRECTORY_TOPICS = [
     title: 'UMS or LPU Touch confusion',
     shortSummary: 'Not sure which portal or app to use for timetables, attendance, or notices.',
     suggestedFirstContact:
-      'University IT / student systems help desk – verify the current contact details.',
+      'University IT / student systems help desk',
     officePlaceholder:
-      'Student portal support desk or orientation IT desk – verify location and hours.',
+      'Student portal support desk or orientation IT desk',
     needsVerification: true,
     whatToExplain: [
       'Which portal or app you are trying to use (UMS or LPU Touch).',
@@ -402,9 +391,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Login-related guidance',
     shortSummary: 'Trouble signing in, password reset questions, or account activation issues.',
     suggestedFirstContact:
-      'IT support desk or student portal help office – verify the current contact details.',
+      'IT support desk or student portal help office',
     officePlaceholder:
-      'Official IT / student support counter – verify location and contact details.',
+      'Official IT / student support counter',
     needsVerification: true,
     whatToExplain: [
       'The exact error message shown on the login screen.',
@@ -425,9 +414,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Understanding college portals',
     shortSummary: 'Learning where notices, exam info, fee receipts, and requests appear.',
     suggestedFirstContact:
-      'Academic advisor or student systems help desk – verify the current contact details.',
+      'Academic advisor or student systems help desk',
     officePlaceholder:
-      'Student facilitation / orientation help desk – verify current office details.',
+      'Student facilitation / orientation help desk',
     needsVerification: true,
     whatToExplain: [
       'Which task you are trying to complete online.',
@@ -446,9 +435,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Help with formal request processes',
     shortSummary: 'How to submit an official online request (such as via RMS) without mistakes.',
     suggestedFirstContact:
-      'Student help desk or concerned department office – verify the current contact details.',
+      'Student help desk or concerned department office',
     officePlaceholder:
-      'Relevant student support / department desk – verify current location and hours.',
+      'Relevant student support / department desk',
     needsVerification: true,
     whatToExplain: [
       'What issue you want to raise formally.',
@@ -470,9 +459,9 @@ export const DIRECTORY_TOPICS = [
     title: 'General administrative guidance',
     shortSummary: 'Questions about ID cards, bonafide requests, registration steps, or office procedures.',
     suggestedFirstContact:
-      'Relevant administrative help desk or student services office – verify the current contact details.',
+      'Relevant administrative help desk or student services office',
     officePlaceholder:
-      'Central student administrative help desk – verify exact counter and working hours.',
+      'Central student administrative help desk',
     needsVerification: true,
     whatToExplain: [
       'The exact administrative task or certificate you need.',
@@ -492,9 +481,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Document-related queries',
     shortSummary: 'Document verification, pending certificates, migration, or submission deadlines.',
     suggestedFirstContact:
-      'Admissions or student records / administrative office – verify the current contact details.',
+      'Admissions or student records / administrative office',
     officePlaceholder:
-      'Student records / admissions verification desk – verify exact counter and timing.',
+      'Student records / admissions verification desk',
     needsVerification: true,
     whatToExplain: [
       'Which document is pending, incorrect, or needs verification.',
@@ -515,9 +504,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Fee-related queries',
     shortSummary: 'Payment confirmation, fee receipts, pending dues, or scholarship/installment queries.',
     suggestedFirstContact:
-      'Accounts / fee help desk or relevant administrative office – verify the current contact details.',
+      'Accounts / fee help desk or relevant administrative office',
     officePlaceholder:
-      'Accounts / student fee counter – verify exact office location and timings.',
+      'Accounts / student fee counter',
     needsVerification: true,
     whatToExplain: [
       'What fee type the query is about (tuition, hostel, exam, or other).',
@@ -540,9 +529,9 @@ export const DIRECTORY_TOPICS = [
     title: 'Unlisted or general first-year problems',
     shortSummary: 'When your issue does not clearly match Academic, Hostel, Campus, Systems, or Admin.',
     suggestedFirstContact:
-      'Help Desk / relevant university office – verify the correct location and contact details.',
+      'Help Desk / relevant university office',
     officePlaceholder:
-      'Central student help desk or first-year support desk – verify current location and hours.',
+      'Central student help desk or first-year support desk',
     needsVerification: true,
     whatToExplain: [
       'A short summary of what happened and when it started.',
@@ -613,9 +602,6 @@ export const WHILE_YOU_WAIT_TIPS = [
   'Contact the relevant office if follow-up is required.',
   'Keep relevant documents or screenshots ready.',
 ];
-
-export const PROCESS_DISCLAIMER =
-  'Processing times depend on the relevant university department. Help Compass does not provide verified resolution-time estimates or live request status.';
 
 export const REQUEST_CATEGORIES = [
   'Academic Issues',

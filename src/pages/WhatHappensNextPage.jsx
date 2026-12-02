@@ -4,13 +4,10 @@ import {
   ClipboardList,
   Clock,
   FileText,
-  Info,
-  ShieldAlert,
   BookOpenText,
   ArrowRight,
 } from 'lucide-react';
 import {
-  PROCESS_DISCLAIMER,
   PROCESS_STEPS,
   RAISE_REQUEST_STEPS,
   WHILE_YOU_WAIT_TIPS,
@@ -100,14 +97,6 @@ export default function WhatHappensNextPage() {
               </li>
             ))}
           </ol>
-
-          <div className="flex items-start gap-2.5 rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-xs text-slate-600">
-            <Info className="mt-0.5 h-4 w-4 shrink-0 text-slate-500" aria-hidden="true" />
-            <span>
-              Help Compass does not provide an RMS login or connect to official university
-              portals. Always sign in only on official channels shared by the university.
-            </span>
-          </div>
         </section>
 
         {/* While You Wait */}
@@ -159,15 +148,6 @@ export default function WhatHappensNextPage() {
             </Link>
           </div>
         </section>
-      </div>
-
-      {/* Disclaimer */}
-      <div
-        role="note"
-        className="flex items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950"
-      >
-        <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" aria-hidden="true" />
-        <p>{PROCESS_DISCLAIMER}</p>
       </div>
 
       <FallbackSupportCard />
