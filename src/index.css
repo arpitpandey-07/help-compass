@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --hc-navy: #0f294a;
+    --hc-navy-light: #1a3d6b;
+    --hc-accent: #2563eb;
+    --hc-accent-soft: #eff6ff;
+    --hc-green: #15803d;
+    --hc-green-soft: #dcfce7;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family:
+      Inter,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      "Helvetica Neue",
+      Arial,
+      sans-serif;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.55;
+  }
+
+  /* Clear visible keyboard focus states across interactive elements */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth subtle fade-in for route & modal transitions */
+@keyframes subtleFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: subtleFadeIn 180ms ease-out;
+}
